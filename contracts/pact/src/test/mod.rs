@@ -22,6 +22,7 @@ mod edge_verdict_binding;
 mod edge_verifier_rotation;
 mod events;
 mod fuzz;
+mod fuzz_anchor_wasm;
 mod integration;
 mod integration_receipt_anchor;
 mod integration_refund_vault;
